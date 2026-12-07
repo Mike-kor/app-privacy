@@ -1,6 +1,6 @@
 # Mike-kor App Privacy Policy
 
-Public privacy-policy page for the 12 Android apps currently listed on the page:
+Public privacy-policy page for the 13 Android apps currently listed on the page:
 
 - Shooter Survival (`com.shootersurvival.app`)
 - NUMERON (`com.mikekor.numeron`)
@@ -14,6 +14,7 @@ Public privacy-policy page for the 12 Android apps currently listed on the page:
 - 신과 통계 (God & Statistics) (`com.indangsoft.godstatistics`)
 - 말랑꼬리: 포근펫 키우기 (`com.mikekor.tailpivot`)
 - 색파라치: 카메라 색 찾기 대결 (`com.indangsoft.colorhunter`)
+- 내가 총사령관 (`com.indangsoft.commander`)
 
 “말랑꼬리: 포근펫 키우기” has an active Google Play closed-test track and package ID `com.mikekor.tailpivot`, confirmed in Play Console on 2026-11-06. It is included in this policy. The web project “밤티월드” is a separate live web experience and is not an Android app in this policy list.
 
