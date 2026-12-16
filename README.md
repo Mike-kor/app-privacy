@@ -23,3 +23,7 @@ The published page is used by the Android apps and Google Play Console. Do not a
 GitHub Pages URL:
 
 - `https://mike-kor.github.io/app-privacy/`
+
+## Forced-update files
+
+`commander/version.json` holds `min_version` for 내가 총사령관 (`com.indangsoft.commander`). The game reads it on launch (raw.githubusercontent.com or GitHub Pages) and sends installs below that version to Google Play. Raise it only after the new version is live on Play; `0.0.0` blocks nobody.
