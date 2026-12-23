@@ -1,0 +1,4 @@
+{
+ "min_code": 0,
+ "_doc": "Forced update for 지구를 떠나지 마 (com.indangsoft.dontleaveearth). Installs whose Play version code is below min_code must update from Google Play before playing. Raise it only after the new version is live on Play. 0 blocks nobody. Only builds from code 15 on check this file."
+}
