@@ -2,7 +2,7 @@
 
 Canonical public privacy policy: https://mike-kor.github.io/app-privacy/
 
-The shared policy covers the current Android game catalog, the public studio site and the separate Bamti World web service. Keep stable package identifiers and legacy anchor IDs; use verified current release behavior and version-specific notices, not assumed SDK/permission behavior. The parent portfolio's app-privacy/index.html is a mirrored fallback; synchronize it when changing this page. Do not modify separate app policy files, account deletion handlers or version gate JSON without verifying the relevant release.
+The shared policy covers the current Android and iPhone (App Store) game catalog, the public studio site and the separate Bamti World web service. Keep stable package identifiers and legacy anchor IDs; use verified current release behavior and version-specific notices, not assumed SDK/permission behavior. The parent portfolio's app-privacy/index.html is a mirrored fallback; synchronize it when changing this page. Do not modify separate app policy files, account deletion handlers or version gate JSON without verifying the relevant release.
 
 ## Android apps
 - 엔드리스엣지 (`com.mikekor.endlessedge`)
@@ -26,7 +26,9 @@ The shared policy covers the current Android game catalog, the public studio sit
 - 벨키퍼 (`com.indangsoft.bellkeeper`)
 - 색파라치 (`com.indangsoft.colorhunter`)
 - 검을 삼킨 자 (`com.indangsoft.swordwithin`)
-- 강호음공 (`com.indangsoft.songattack`)
+- 금지된 음공 (`com.indangsoft.songattack`)
+- 지옥에 떨어지다 (`com.indangsoft.gamdong`)
+- 빛어게인 : 비트어게인 리듬 액션 (`com.indangsoft.beatagain`)
 
 ## Individual policy URLs
 - FishWalk: /app-privacy/fishwalk.html
